@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feed Me</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="tray" aria-label="Food"></nav>
+
+<main id="stage">
+  <div id="photo">
+    <img data-face="closed" src="photos/closed.jpg" alt="" draggable="false">
+    <img data-face="open" src="photos/open.jpg" alt="" draggable="false">
+    <img data-face="bite" src="photos/bite.jpg" alt="" draggable="false">
+  </div>
+  <div id="days"></div>
+  <div id="talk">
+  <p id="words" aria-live="polite">배고프다 밥 가져와</p>
+  <div id="count" hidden></div>
+  </div>
+  <button id="sound" type="button" aria-label="Write what you want to eat" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#33231f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 3h18v11l-7 7H3z" fill="#ffe27a"/>
+      <path d="M21 14h-7v7"/>
+      <path d="M7 8h10M7 12h5"/>
+    </svg>
+  </button>
+  <form id="quiz">
+    <label for="answer" id="question"></label>
+    <input id="answer" type="text" maxlength="40" autocomplete="off">
+    <button type="submit">정답!</button>
+  </form>
+  <form id="note">
+    <label for="wish">애기 뭐 먹을래</label>
+    <input id="wish" type="text" maxlength="40" autocomplete="off">
+    <button type="submit">솔직하게 말하셈</button>
+  </form>  
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
